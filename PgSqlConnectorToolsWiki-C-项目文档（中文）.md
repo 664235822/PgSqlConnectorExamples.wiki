@@ -43,8 +43,6 @@ public class PgSqlConnector : ModuleRules
 	]
 }
 ```
-
-``` 
 **PgSqlExampleActor.h**
 ``` 
 #pragma once
