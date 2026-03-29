@@ -18,7 +18,7 @@ public class PgSqlConnector : ModuleRules
 ``` 
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.4",
+	"EngineAssociation": "5.7",
 	"Category": "",
 	"Description": "",
 	"Modules": [
